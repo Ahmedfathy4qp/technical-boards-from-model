@@ -1,0 +1,54 @@
+====================================================================
+النسخة العربي — انسخ من هنا
+====================================================================
+
+أنا مرفق لك ملف SKILL.md وملف CHECKLIST.md. اقرأهم كويس والتزم بيهم حرفياً،
+وهما فوق أي تعارض مع أي فايل ريفرنس هبعتهولك.
+
+المطلوب: لوح تنفيذية كاملة من الموديل المرفق (FBX مصدّر من 3ds Max).
+وحدة الموديل: [اكتب الوحدة، غالباً سم]. الأبعاد على اللوح بالسم.
+
+[اختياري: مرفق ريفرنس/تمبلت المكتب بتاعي — اعمل بنفس التمبلت وترتيب اللوح
+والخرطوشة واسم المكتب وكل الداتا اللي في الجنب، ولو الريفرنس فايل كاد امشِ
+بنفس أسامي ليراته وألوانها.]
+[اختياري: مرفق صور الرندر النهائية — الماتريل والـHidden Light خدهم منها.]
+[اختياري: بيانات الخرطوشة: اسم المشروع / المالك / الموقع / المكتب / التاريخ.]
+
+نفذ بالترتيب المثبت في الاسكيل: بلوك البلان الأساسي بالحوائط والمحارة
+2+2 سم، ثم Dimensions، Wall Finishes، Flooring، Ceiling، Lighting
+Dimensions، Switches، Power، HVAC، Furniture Plan آخر لوحة في البلانات، ثم واجهات كل فراغ الأربعة. الأنظمة اللي مش في الموديل (اسويتشات/باور/تكييف) حطها
+بالمعايير اللي في الاسكيل وعلّم عليها ASSUMED/PROPOSED، وابعتلي قائمة
+الافتراضات والحاجات الغامضة في الموديل لوحدها عشان أراجعها.
+
+قبل التسليم نفذ CHECKLIST.md على الفايلات الفعلية وبلغني بالنتيجة.
+التسليم: PDF جاهز للطباعة + فايل كاد قابل للتعديل (DXF) بليرات مفصولة
+وألوان مظبوطة، مع بعض في نفس الرسالة، وقولي أساس سكيل/وحدة فايل الكاد.
+
+====================================================================
+English version — copy from here
+====================================================================
+
+I have attached SKILL.md and CHECKLIST.md. Read them carefully and follow
+them literally; they override any conflict with a reference file I send.
+
+Task: a complete site execution drawing set from the attached model
+(FBX exported from 3ds Max). Model unit: [state it, usually cm].
+Figured dimensions on sheets in cm.
+
+[Optional: my office reference/template is attached — replicate its
+template, sheet order, title block, office name and all side data; if it
+is a CAD file, follow its exact layer names and colours.]
+[Optional: final render images attached — read materials and hidden
+light from them.]
+[Optional: title-block data: project / owner / location / office / date.]
+
+Work in the fixed order in the skill: base plan block (walls + 2+2 cm
+plaster), then Dimensions, Wall Finishes, Flooring, Ceiling, Lighting
+Dimensions, Switches, Power, HVAC, Furniture Plan as the last plan sheet, then four elevations per space. Systems absent from the model (switches/power/HVAC) go in by
+the standards in the skill, marked ASSUMED/PROPOSED, with a separate
+assumptions + model-ambiguities list for my review.
+
+Before delivering, run CHECKLIST.md against the actual files and report
+the result. Deliver print PDF + editable CAD (DXF) with separated,
+correctly coloured layers, together in one message, and state the CAD
+file's scale/unit basis.
